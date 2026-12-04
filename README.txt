@@ -1,18 +1,22 @@
-KARTU NAMA DIGITAL NFC — HERU TANUWIJAYA
+KARTU NAMA DIGITAL — HERU TANUWIJAYA
 
-Isi paket:
-- index.html                 Halaman profil digital
-- heru-tanuwijaya.vcf        File kontak untuk tombol Simpan Kontak
-- heru-profile.jpg           Foto profil hitam-putih (foto asli yang diberikan)
-- malindo-logo-reference.jpg Referensi logo dari kartu nama yang diberikan
+Upload semua file di ZIP ini ke halaman utama repository GitHub:
+dharmawanheru96-droid/heru-digital-card
 
-Cara kerja:
-1. Upload seluruh isi folder ini ke hosting statis (misalnya GitHub Pages).
-2. Setelah website memiliki URL publik permanen, buat QR code dari URL tersebut.
-3. Tulis URL yang sama ke stiker NFC (NDEF URI).
-4. Pengunjung tap NFC atau scan QR, lalu menekan Simpan Kontak.
+File:
+- index.html
+- card-design-final.png
+- heru-profile.jpg
+- malindo-logo-reference.jpg
+- heru-tanuwijaya.vcf
+- README.txt
 
-Catatan:
-- QR belum dibuat karena URL publik website belum ada.
-- Tombol Simpan Kontak mengunduh vCard (.vcf).
-- Nomor WhatsApp utama: +62 878 7731 8584.
+Jika GitHub menanyakan konfirmasi untuk mengganti file dengan nama sama, lanjutkan/commit changes.
+GitHub Pages harus menggunakan branch main dan folder /(root).
+
+URL profil:
+https://dharmawanheru96-droid.github.io/heru-digital-card/
+
+QR di desain kartu mengarah ke URL profil tersebut.
+Tombol Simpan Kontak mengunduh file vCard (.vcf).
+Stiker NFC nantinya ditulis dengan URL profil yang sama.

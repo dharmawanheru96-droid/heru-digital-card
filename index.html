@@ -5,64 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17191d">
 <title>Heru Tanuwijaya | Digital Business Card</title>
+<meta name="description" content="Kartu nama digital Heru Tanuwijaya, Purchasing Manager PT. Malindo Feedmill Tbk.">
+<meta property="og:title" content="Heru Tanuwijaya | Digital Business Card">
+<meta property="og:description" content="Tap NFC atau scan QR untuk menyimpan kontak Heru Tanuwijaya.">
+<meta property="og:image" content="card-design-final.png">
 <style>
-:root{--ink:#17191d;--paper:#f7f7f5;--muted:#c8c9cc;--line:#45484e}
 *{box-sizing:border-box}
-body{margin:0;background:#e9e9e7;color:var(--paper);font-family:Arial,Helvetica,sans-serif}
-.wrap{width:min(100%,560px);margin:0 auto;background:var(--ink);min-height:100vh;overflow:hidden;position:relative}
-.top{height:14px;background:linear-gradient(90deg,#111 0 70%,#aaa 70% 100%)}
-.hero{background:#f7f7f5;color:#17191d;padding:26px 24px 30px;position:relative}
-.brand{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-height:68px}
-.brand img{width:150px;max-height:72px;object-fit:contain}
-.brand-name{font-weight:800;font-size:17px;line-height:1.15;letter-spacing:.3px}
-.portrait-frame{width:min(76vw,330px);height:min(76vw,330px);margin:22px auto 0;border-radius:50%;padding:8px;background:linear-gradient(135deg,#fff,#85878b,#fff);box-shadow:0 0 0 4px #d8d9db}
-.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 38%;border-radius:50%;display:block;filter:grayscale(1)}
-.name-panel{padding:26px 26px 18px;background:var(--ink);border-radius:0 120px 0 0;margin-top:-2px}
-h1{font-size:clamp(27px,7vw,38px);line-height:1.06;margin:0 0 8px;font-weight:800;letter-spacing:.3px}
-.role{font-size:20px;font-style:italic;color:#e3e3e3;margin:0}
-.rule{height:2px;background:linear-gradient(90deg,#777,#eee,#777);margin:20px 0}
-.details{padding:0 26px 22px;background:var(--ink)}
-.item{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid #3c3e43;align-items:start}
-.label{font-size:11px;letter-spacing:1px;color:#c9cace;font-weight:700;padding-top:3px}
-.value{font-size:15px;line-height:1.4;color:#fff;overflow-wrap:anywhere}
-.value a{color:inherit;text-decoration:none}
-.address{font-size:14px;line-height:1.5;color:#ddd;padding:16px 0 8px}
-.actions{display:grid;grid-template-columns:1fr 92px;gap:12px;padding:16px 24px 30px;align-items:center;background:var(--ink)}
-.save{display:block;text-align:center;text-decoration:none;background:#f0f0ef;color:#17191d;border:1px solid #fff;border-radius:18px;padding:17px 12px;font-weight:800;font-size:17px;box-shadow:0 3px 0 #aaa}
-.save small{display:block;font-style:italic;font-weight:400;font-size:13px;margin-top:3px}
-.nfc{text-align:center;color:#eee;font-weight:800;font-size:22px}
-.nfc small{display:block;font-size:10px;letter-spacing:1px;font-weight:500;margin-top:4px}
-.foot{padding:0 24px 24px;text-align:center;color:#aeb0b4;font-size:11px}
-@media(min-width:560px){.wrap{margin:24px auto;min-height:auto;box-shadow:0 8px 36px #0002;border-radius:18px}.top{border-radius:18px 18px 0 0}}
+html,body{margin:0;min-height:100%;background:#e8e8e8;font-family:Arial,Helvetica,sans-serif}
+.stage{width:min(100%,560px);margin:0 auto;position:relative;line-height:0;box-shadow:0 8px 30px rgba(0,0,0,.14)}
+.card{display:block;width:100%;height:auto}
+.save-contact{position:absolute;left:4.2%;top:86.0%;width:53.5%;height:10.5%;display:block;border-radius:28px;background:transparent;text-decoration:none}
+.save-contact:focus-visible{outline:4px solid #e2b84b;outline-offset:3px}
+.hint{position:absolute;left:50%;transform:translateX(-50%);bottom:8px;color:#555;font-size:11px;line-height:1.4;text-align:center;width:90%}
+@media(min-width:600px){.stage{margin:22px auto}.hint{bottom:-26px}}
 </style>
 </head>
 <body>
-<main class="wrap">
-  <div class="top"></div>
-  <section class="hero">
-    <div class="brand">
-      <img src="malindo-logo-reference.jpg" alt="Logo Malindo">
-      <div class="brand-name">PT. MALINDO<br>FEEDMILL Tbk.</div>
-    </div>
-    <div class="portrait-frame"><img src="heru-profile.jpg" alt="Foto Heru Tanuwijaya"></div>
-  </section>
-  <section class="name-panel">
-    <h1>HERU TANUWIJAYA</h1>
-    <p class="role">Purchasing Manager</p>
-    <div class="rule"></div>
-  </section>
-  <section class="details">
-    <div class="item"><div class="label">OFFICE</div><div class="value"><a href="tel:+622548480855">+62 254 848 0855</a></div></div>
-    <div class="item"><div class="label">WHATSAPP</div><div class="value"><a href="https://wa.me/6287877318584">+62 878 7731 8584</a></div></div>
-    <div class="item"><div class="label">EMAIL</div><div class="value"><a href="mailto:heru.tanuwijaya@malindofeedmill.co.id">heru.tanuwijaya@malindofeedmill.co.id</a></div></div>
-    <div class="item"><div class="label">WEBSITE</div><div class="value"><a href="https://www.malindofeedmill.com" target="_blank" rel="noopener">www.malindofeedmill.com</a></div></div>
-    <div class="address">Kawasan Industri Modern Cikande Blok Q-5<br>Jl. Raya Jakarta–Serang KM. 68, Serang – Banten</div>
-  </section>
-  <section class="actions">
-    <a class="save" href="heru-tanuwijaya.vcf" download>＋ SIMPAN KONTAK<small>Add to Contacts</small></a>
-    <div class="nfc">)))<small>NFC BUSINESS CARD</small></div>
-  </section>
-  <div class="foot">Tap NFC atau scan QR untuk membuka profil digital ini.</div>
+<main class="stage">
+  <img class="card" src="card-design-final.png" alt="Kartu nama digital Heru Tanuwijaya, Purchasing Manager PT. Malindo Feedmill Tbk.">
+  <a class="save-contact" href="heru-tanuwijaya.vcf" download="Heru-Tanuwijaya.vcf" aria-label="Simpan kontak Heru Tanuwijaya"></a>
 </main>
 </body>
 </html>
